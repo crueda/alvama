@@ -1,0 +1,8 @@
+{
+  "name": "alvama-ice-experience",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

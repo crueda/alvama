@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070b17" />
+    <meta name="description" content="Tres capítulos, un viaje. Una experiencia audiovisual de Alvama Ice que se revela cada 24 horas." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Alvama Ice · En tres tiempos" />
+    <meta property="og:description" content="Una experiencia audiovisual en tres capítulos. Cada uno llega a su tiempo." />
+    <title>Alvama Ice · En tres tiempos</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <div class="page-glow" aria-hidden="true"></div>
+    <div class="site-wrap">
+      <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Alvama Ice, inicio">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="brand-name">ALVAMA <em>ICE</em></span>
+        </a>
+        <span class="header-edition"><span class="live-dot"></span> EXPERIENCIA EXCLUSIVA / 001</span>
+      </header>
+
+      <main id="inicio">
+        <section class="hero" aria-labelledby="page-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> UNA HISTORIA EN TRES TIEMPOS</p>
+            <h1 id="page-title">Siente el<br /><span>momento.</span></h1>
+            <p class="hero-description">Tres capítulos. Un viaje que se descubre a tu ritmo. Dale al play y deja que las próximas 24 horas hagan el resto.</p>
+
+            <div class="hero-details">
+              <div class="detail-item"><span class="detail-number">03</span><span class="detail-label">CAPÍTULOS</span></div>
+              <div class="detail-divider"></div>
+              <div class="detail-item"><span class="detail-number">24<span class="detail-unit">H</span></span><span class="detail-label">ENTRE CADA UNO</span></div>
+            </div>
+
+            <a class="scroll-link" href="#capitulos"><span class="scroll-icon" aria-hidden="true">↓</span> EXPLORA LOS CAPÍTULOS</a>
+          </div>
+
+          <div class="feature" aria-label="Reproductor de capítulos">
+            <div class="feature-orbit feature-orbit-one" aria-hidden="true"></div>
+            <div class="feature-orbit feature-orbit-two" aria-hidden="true"></div>
+            <div class="feature-card">
+              <div class="feature-topline"><span id="feature-index">01 / 03</span><span class="topline-spark" aria-hidden="true">✦</span><span>ALVAMA ICE</span></div>
+              <div class="screen" id="screen">
+                <div class="poster" id="poster">
+                  <div class="poster-noise" aria-hidden="true"></div>
+                  <div class="poster-rings" aria-hidden="true"></div>
+                  <div class="poster-caption"><span>AN AUDIOVISUAL EXPERIENCE</span><strong>ALVAMA<br /><i>ICE</i></strong><span>EN TRES TIEMPOS</span></div>
+                  <button class="play-button" id="play-button" type="button" aria-label="Reproducir capítulo 1"><span class="play-triangle" aria-hidden="true"></span></button>
+                  <span class="poster-bottom">PULSA PARA ENTRAR <span aria-hidden="true">↗</span></span>
+                </div>
+                <iframe id="video-frame" title="Vídeo de Alvama Ice" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe>
+              </div>
+              <div class="feature-bottomline"><span id="feature-title">CAPÍTULO 01</span><span id="feature-state" class="state-pill">DISPONIBLE</span></div>
+            </div>
+            <span class="feature-side-note" aria-hidden="true">THE EXPERIENCE / ALVAMA ICE</span>
+          </div>
+        </section>
+
+        <section class="chapters" id="capitulos" aria-labelledby="chapters-title">
+          <div class="section-heading">
+            <div><p class="eyebrow"><span class="eyebrow-line"></span> EL RECORRIDO</p><h2 id="chapters-title">Cada capítulo,<br /><span>a su tiempo.</span></h2></div>
+            <p>La cuenta atrás empieza cuando abres un vídeo. El siguiente se desbloquea 24 horas después.</p>
+          </div>
+
+          <div class="chapter-list" id="chapter-list">
+            <article class="chapter-card is-selected" data-chapter="0">
+              <div class="chapter-number">01<span class="chapter-asterisk">✦</span></div>
+              <div class="chapter-info"><span class="chapter-kicker">EL COMIENZO</span><h3>Capítulo uno</h3><p>El primer pulso de la historia.</p></div>
+              <div class="chapter-action"><span class="chapter-status" data-status>Disponible ahora</span><button type="button" data-select="0" aria-label="Seleccionar capítulo uno">VER CAPÍTULO <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="chapter-card is-locked" data-chapter="1">
+              <div class="chapter-number">02<span class="chapter-asterisk">✦</span></div>
+              <div class="chapter-info"><span class="chapter-kicker">LA CONTINUACIÓN</span><h3>Capítulo dos</h3><p>La historia sigue cuando llega el momento.</p></div>
+              <div class="chapter-action"><span class="chapter-status" data-status>Abre el capítulo 1 para iniciar la espera</span><button type="button" data-select="1" aria-label="Seleccionar capítulo dos" disabled>EN ESPERA <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="chapter-card is-locked" data-chapter="2">
+              <div class="chapter-number">03<span class="chapter-asterisk">✦</span></div>
+              <div class="chapter-info"><span class="chapter-kicker">EL DESENLACE</span><h3>Capítulo tres</h3><p>El último momento del viaje.</p></div>
+              <div class="chapter-action"><span class="chapter-status" data-status>Abre el capítulo 2 para iniciar la espera</span><button type="button" data-select="2" aria-label="Seleccionar capítulo tres" disabled>EN ESPERA <span aria-hidden="true">↗</span></button></div>
+            </article>
+          </div>
+
+          <div class="experience-note"><span class="note-icon" aria-hidden="true">✳</span><p>Tu progreso se guarda en este navegador. Puedes cerrar la página y volver cuando quieras.</p><span class="note-dashes" aria-hidden="true">///</span></div>
+          <p class="storage-warning" id="storage-warning" hidden>Este navegador no permite guardar el progreso. La cuenta atrás se perderá al cerrar la página.</p>
+        </section>
+      </main>
+
+      <footer class="site-footer"><span class="footer-brand">ALVAMA <em>ICE</em></span><span>EN TRES TIEMPOS · UNA EXPERIENCIA AUDIOVISUAL</span><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
+    </div>
+    <div class="sr-only" id="announcement" aria-live="polite"></div>
+  </body>
+</html>
