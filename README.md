@@ -12,6 +12,8 @@ Web estática para GitHub Pages con tres vídeos de [la carpeta original de Driv
 
 La reproducción usa la vista previa pública de Google Drive. Los archivos deben seguir compartidos con acceso de lectura para cualquier persona con el enlace. La página puede detectar la apertura, pero Drive no informa a una web externa de si el vídeo se ha reproducido o terminado.
 
+El QR de la web está disponible en [PNG de alta resolución](assets/qr-alvama-ice.png) y [SVG vectorial](assets/qr-alvama-ice.svg).
+
 **Límite del acceso:** GitHub Pages es un alojamiento estático. El bloqueo es una experiencia por navegador, no un control de acceso seguro: borrar los datos del navegador, usar otro dispositivo, cambiar el reloj o acceder al enlace original de Drive permite saltarse la espera. Para impedirlo de verdad harían falta un servidor y una identidad de usuario.
 
 ## Desarrollo
