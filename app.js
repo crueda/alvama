@@ -14,6 +14,8 @@ const playButton = document.querySelector("#play-button");
 const featureIndex = document.querySelector("#feature-index");
 const featureTitle = document.querySelector("#feature-title");
 const featureState = document.querySelector("#feature-state");
+const posterChapter = document.querySelector("#poster-chapter");
+const openOriginal = document.querySelector("#open-original");
 const announcement = document.querySelector("#announcement");
 const storageWarning = document.querySelector("#storage-warning");
 
@@ -52,12 +54,15 @@ function selectChapter(index) {
   selectedChapter = index;
   videoFrame.hidden = true;
   videoFrame.removeAttribute("src");
+  openOriginal.hidden = true;
+  openOriginal.removeAttribute("href");
   poster.hidden = false;
   featureIndex.textContent = `${String(index + 1).padStart(2, "0")} / 03`;
   featureTitle.textContent = CHAPTERS[index].title;
+  posterChapter.textContent = CHAPTERS[index].title;
   playButton.setAttribute("aria-label", `Reproducir capítulo ${index + 1}`);
   render();
-  document.querySelector(".feature").scrollIntoView({ behavior: "smooth", block: "center" });
+  document.querySelector(".feature").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function playSelectedChapter() {
@@ -70,10 +75,13 @@ function playSelectedChapter() {
     announcement.textContent = `Capítulo ${selectedChapter + 1} abierto. La espera del siguiente capítulo ha comenzado.`;
   }
 
-  videoFrame.src = `https://drive.google.com/file/d/${CHAPTERS[selectedChapter].id}/preview`;
+  const videoUrl = `https://drive.google.com/file/d/${CHAPTERS[selectedChapter].id}/preview`;
+  videoFrame.src = videoUrl;
   videoFrame.title = `Alvama Ice, capítulo ${selectedChapter + 1}`;
   poster.hidden = true;
   videoFrame.hidden = false;
+  openOriginal.href = videoUrl;
+  openOriginal.hidden = false;
   render();
 }
 

@@ -8,6 +8,7 @@ Web estática para GitHub Pages con tres vídeos de [la carpeta original de Driv
 - Al pulsar reproducir se guarda la hora de apertura en `localStorage`. El segundo se habilita 24 horas después.
 - Al pulsar reproducir en el segundo empieza una nueva espera de 24 horas para el tercero.
 - El progreso persiste en ese navegador y se sincroniza entre sus pestañas. Se pueden volver a ver los capítulos abiertos.
+- Los vídeos se muestran en su proporción original 9:16, a todo el ancho disponible en móvil. Tras abrir uno, también aparece un enlace para verlo directamente en Drive.
 
 La reproducción usa la vista previa pública de Google Drive. Los archivos deben seguir compartidos con acceso de lectura para cualquier persona con el enlace. La página puede detectar la apertura, pero Drive no informa a una web externa de si el vídeo se ha reproducido o terminado.
 
