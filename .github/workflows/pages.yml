@@ -28,7 +28,7 @@ jobs:
           mkdir public
           cp index.html styles.css app.js timeline.js favicon.svg public/
           mkdir public/assets
-          cp assets/qr-alvama-ice.png assets/qr-alvama-ice.svg public/assets/
+          cp assets/qr-alvama-ice.png assets/qr-alvama-ice.svg assets/qr-alvama-ice.jpg public/assets/
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
       - name: Subir web
