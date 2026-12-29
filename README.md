@@ -29,6 +29,6 @@ npm test
 
 ## Publicación
 
-El workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) publica automáticamente cada cambio en `main`. GitHub Pages debe estar habilitado con origen **GitHub Actions** en la configuración del repositorio. La dirección prevista es `https://crueda.github.io/alvama/`.
+El workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) publica automáticamente cada cambio en `main`. GitHub Pages está configurado con origen **GitHub Actions**. La web está publicada en [crueda.github.io/alvama](https://crueda.github.io/alvama/).
 
 Los enlaces de los vídeos están en [`app.js`](app.js). Si se reemplaza alguno en Drive, hay que actualizar su ID allí.
